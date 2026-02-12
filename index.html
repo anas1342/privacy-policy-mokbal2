@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>سياسة الخصوصية - الشيخ مقبل الوادعي</title>
+    <style>
+        /* ================ خالص 100% - لا يوجد أي مكتبات خارجية ================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f4f8fc;
+            color: #1a2e3b;
+            line-height: 1.7;
+            padding: 1.2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* بطاقة الخصوصية الأساسية */
+        .privacy-card {
+            max-width: 950px;
+            width: 100%;
+            background: white;
+            box-shadow: 0 15px 30px rgba(0, 45, 60, 0.08);
+            border-radius: 36px;
+            padding: 2rem 1.8rem;
+            border: 1px solid #cde1e7;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0.6rem; }
+            .privacy-card { padding: 1.5rem 1.2rem; border-radius: 24px; }
+        }
+
+        /* ========== الهوية في الوسط ========== */
+        .app-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #cde0e5;
+            padding-bottom: 1.6rem;
+        }
+
+        .icon-box {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(145deg, white, #ecf3f6);
+            border-radius: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            border: 1px solid #b8d1d9;
+            box-shadow: 0 8px 18px rgba(0,60,80,0.06);
+        }
+
+        .icon-box img {
+            width: 84px;
+            height: 84px;
+            border-radius: 22px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .app-title {
+            font-size: 2.1rem;
+            font-weight: 900;
+            color: #0c4c59;
+            margin-bottom: 0.3rem;
+            line-height: 1.2;
+            word-break: break-word;
+        }
+
+        .developer-name {
+            font-size: 1.2rem;
+            font-weight: 800;
+            background: #e3f0f4;
+            padding: 0.5rem 1.8rem;
+            border-radius: 60px;
+            color: #0b5b68;
+            display: inline-block;
+            border: 1px solid #97c0c9;
+            margin-top: 0.5rem;
+        }
+
+        .legal-tag {
+            font-size: 1rem;
+            font-weight: 600;
+            background: #cde7ec;
+            padding: 0.3rem 1.6rem;
+            border-radius: 50px;
+            color: #074f5c;
+            margin-top: 0.6rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* ========== العناوين ========== */
+        h2 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #105a67;
+            margin: 1.5rem 0 1rem;
+            border-right: 8px solid #258296;
+            padding-right: 1.1rem;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #146f7e;
+            margin-top: 1.4rem;
+            margin-bottom: 0.8rem;
+        }
+
+        /* ========== النصوص والفقرات ========== */
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.08rem;
+            color: #1c424e;
+            text-align: justify;
+        }
+
+        ul {
+            margin-right: 1.2rem;
+            margin-bottom: 1.4rem;
+            list-style: none;
+        }
+
+        ul li {
+            margin-bottom: 0.7rem;
+            font-size: 1.08rem;
+            padding-right: 1.8rem;
+            position: relative;
+        }
+
+        /* أيقونات محلية عبر Unicode/SVG نصي */
+        ul li::before {
+            content: "✓";
+            color: #178696;
+            font-weight: 900;
+            position: absolute;
+            right: -5px;
+            top: 0;
+            font-size: 1.1rem;
+        }
+
+        .policy-block {
+            background: #f7fbfd;
+            padding: 1.4rem 1.6rem;
+            border-radius: 28px;
+            margin-bottom: 1.5rem;
+            border: 1px solid #d2e4ea;
+        }
+
+        .permission-badge {
+            display: inline-block;
+            background: #d9ecf0;
+            padding: 0.25rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #0a5966;
+            margin-left: 0.4rem;
+            margin-bottom: 0.3rem;
+            border: 1px solid #8ebcc6;
+            font-family: 'Courier New', monospace;
+        }
+
+        .highlight-box {
+            background: #e0f1f2;
+            border-right: 6px solid #258f9c;
+            padding: 1.1rem 1.6rem;
+            border-radius: 22px;
+            margin: 1.5rem 0;
+            font-weight: 500;
+            color: #074d59;
+        }
+
+        .entity-strip {
+            background: #d1e7ec;
+            border-radius: 40px;
+            padding: 1rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 1.2rem;
+            margin: 1.8rem 0 0.5rem;
+            border: 1px solid #79aeb9;
+        }
+
+        .footer-area {
+            margin-top: 2.2rem;
+            padding-top: 1.4rem;
+            border-top: 2px solid #c2dae0;
+            text-align: center;
+            color: #186e7c;
+            font-size: 1rem;
+        }
+
+        .btn-like {
+            background: #0d5f6b;
+            color: white;
+            padding: 0.3rem 1.8rem;
+            border-radius: 60px;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        a {
+            color: #0e6f7e;
+            text-decoration: none;
+            border-bottom: 1px solid #86b7c0;
+            font-weight: 600;
+        }
+
+        a:hover {
+            color: #043e48;
+            border-bottom: 2px solid #054b55;
+        }
+
+        /* fallback للأيقونة إذا لم توجد */
+        .fallback-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1e6e7c;
+            color: white;
+            font-size: 3rem;
+            font-weight: 900;
+            border-radius: 22px;
+            width: 84px;
+            height: 84px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="privacy-card">
+
+    <!-- ===== الهوية: أيقونة + اسم التطبيق + الكيان القانوني ===== -->
+    <div class="app-header">
+        <div class="icon-box">
+            <!-- icon2.png - نفس الاسم المطلوب -->
+            <img src="image/icon2.png" alt="شعار الشيخ مقبل الوادعي" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'fallback-icon\'>م</div>';">
+        </div>
+        <div class="app-title">الشيخ مقبل الوادعي</div>
+        <span class="developer-name">✦ The Electronic Thunder ✦</span>
+        <span class="legal-tag">⏺ الكيان القانوني: شركة الإلكترون ثاندر</span>
+    </div>
+
+    <!-- ===== إفادة مباشرة للمراجعة ===== -->
+    <div style="text-align: center; margin-bottom: 1.8rem;">
+        <span style="background: #d3ebf0; padding: 0.6rem 1.8rem; border-radius: 60px; font-weight: 800; color: #03505e; display: inline-block; border: 1px solid #68a4b0;">
+        📌 سياسة خصوصية تطبيق "الشيخ مقبل الوادعي" - المطور: The Electronic Thunder
+        </span>
+    </div>
+
+    <!-- ===== المقدمة: لا جمع للبيانات ===== -->
+    <div style="background: #e7f3f5; padding: 1.2rem; border-radius: 48px; margin-bottom: 1.8rem; text-align: center;">
+        <span style="font-size: 1.3rem; font-weight: 900; color: #0a535f;">🔒 هذا التطبيق لا يجمع أي بيانات شخصية نهائياً</span>
+    </div>
+
+    <!-- ===== ١. الأذونات الحقيقية (من المانيفست) ===== -->
+    <h2>🛡️ الأذونات المستخدمة (فقط المصرح بها)</h2>
+    <div class="policy-block">
+        <p style="font-weight: 700; color: #064856;">✓ الأذونات الموجودة فعلياً في ملف البيان:</p>
+        <ul>
+            <li><strong>الإنترنت (INTERNET):</strong> يُستخدم لجلب المحتوى الجديد (المقالات، الفتاوى، الكتب، الصوتيات). لا يُرسل أي معرفات.</li>
+            <li><strong>الكتابة على الذاكرة الخارجية (WRITE_EXTERNAL_STORAGE):</strong> مقتصر على إصدار أندرويد 28 وما دون. يُستخدم فقط لحفظ ملفات PDF أو الصوتيات داخل مجلد التطبيق الحصري. لا يقرأ التطبيق ملفات المستخدم.</li>
+        </ul>
+        <div style="background: #dbeaef; border-radius: 30px; padding: 0.8rem 1.2rem; margin-top: 0.7rem;">
+            <span style="font-weight: 800;">🔹 الأذونات بالضبط:</span> 
+            <span style="font-family: 'Courier New', monospace; background: white; padding: 0.2rem 0.8rem; border-radius: 20px; margin-right: 0.5rem; display: inline-block; margin-top: 0.2rem;">android.permission.INTERNET</span>
+            <span style="font-family: 'Courier New', monospace; background: white; padding: 0.2rem 0.8rem; border-radius: 20px; margin-right: 0.5rem; display: inline-block; margin-top: 0.2rem;">android.permission.WRITE_EXTERNAL_STORAGE (maxSdk=28)</span>
+        </div>
+        <p style="margin-top: 1rem; color: #165a65;"><strong>⚠️ لا يوجد أي أذونات أخرى:</strong> لا ميكروفون، لا كاميرا، لا موقع، لا جهات اتصال، لا تسجيل دخول.</p>
+    </div>
+
+    <!-- ===== ٢. جمع البيانات = صفر ===== -->
+    <h2>📊 جمع البيانات (لاشيء)</h2>
+    <div class="policy-block">
+        <p><strong>تطبيق "الشيخ مقبل الوادعي" لا يجمع أي بيانات على الإطلاق.</strong> لا يحلل، لا يتتبع، لا يخزن أي معلومات عنك أو عن جهازك. جميع محتويات التطبيق:</p>
+        <ul>
+            <li>الكتب، المقالات، الفتاوى، الأحاديث، الصوتيات، التعريف بالشيخ، المفضلة.</li>
+            <li>المفضلة تُحفظ <strong>محلياً فقط</strong> على جهازك، ولا تُرسل إلى خوادمنا.</li>
+        </ul>
+        <p>نحن لا نستخدم Google Analytics، Firebase، أو أي أدوات إحصاء.</p>
+    </div>
+
+    <!-- ===== ٣. التخزين المحلي والمفضلة ===== -->
+    <h2>💾 المفضلة والتخزين</h2>
+    <div class="policy-block">
+        <p>جميع عناصر المفضلة وقوائم الاستماع مخزنة بشكل محلي على جهازك. يمكنك حذفها عبر مسح بيانات التطبيق أو إلغاء تثبيته. نحن لا نستطيع الوصول إليها.</p>
+    </div>
+
+    <!-- ===== ٤. مشاركة البيانات ===== -->
+    <h2>↔️ مشاركة البيانات</h2>
+    <div class="policy-block">
+        <p><strong>لا تتم مشاركة أي بيانات</strong> مع أي طرف ثالث، لعدم وجود بيانات أصلًا. لا إعلانات، لا شبكات اجتماعية.</p>
+    </div>
+
+    <!-- ===== ٥. الأمان ===== -->
+    <h2>🔐 الأمان</h2>
+    <div class="policy-block">
+        <p>الاتصال بين التطبيق وخوادمنا مشفر بـ HTTPS. لا يتم تخزين أي بيانات شخصية على خوادمنا.</p>
+    </div>
+
+    <!-- ===== ٦. حذف البيانات ===== -->
+    <h2>🗑️ حذف البيانات</h2>
+    <div class="policy-block">
+        <p>لا توجد بيانات عندنا لنحذفها. المفضلة والمحتويات المحلية تُحذف تلقائيًا عند إزالة التطبيق.</p>
+    </div>
+
+    <!-- ===== ٧. خصوصية الأطفال ===== -->
+    <h2>🧒 خصوصية الأطفال</h2>
+    <div class="policy-block">
+        <p>التطبيق آمن لجميع الأعمار ولا يجمع أي بيانات من الأطفال.</p>
+    </div>
+
+    <!-- ===== ٨. تحديثات السياسة ===== -->
+    <h2>📅 التغييرات على هذه السياسة</h2>
+    <div class="policy-block">
+        <p>سيتم تحديث الصفحة عند الحاجة. آخر تحديث: <strong>١٣ فبراير ٢٠٢٦</strong>.</p>
+    </div>
+
+    <!-- ===== بيان المطابقة القوي - اسم التطبيق والمطور ===== -->
+    <div class="highlight-box">
+        <strong>📄 إفادة رسمية لمراجعة Google Play:</strong> هذه الصفحة تمثل سياسة الخصوصية الحصرية والفعلية لتطبيق <strong>"الشيخ مقبل الوادعي"</strong> (com.sheikh.muqbil.alwadie). المطور والكيان القانوني: <strong>The Electronic Thunder</strong>. جميع الأذونات المذكورة مستخلصة من ملف AndroidManifest.xml ولا توجد أذونات إضافية. اسم التطبيق والمطور مذكوران بوضوح طبقاً لمتجر Google Play.
+    </div>
+
+    <!-- ===== شريط الكيان + اسم التطبيق ===== -->
+    <div class="entity-strip">
+        <span style="font-size: 1.3rem; font-weight: 900; color: #0a4f5b;">⚡ The Electronic Thunder</span>
+        <span style="color: #1e5f6b; font-size: 1.4rem;">◈</span>
+        <span style="font-size: 1.5rem; font-weight: 900; color: #08434e;">الشيخ مقبل الوادعي</span>
+        <span style="color: #1e5f6b; font-size: 1.4rem;">◈</span>
+        <span style="background: white; padding: 0.2rem 1.1rem; border-radius: 50px; font-weight: 700;">com.sheikh.muqbil.alwadie</span>
+    </div>
+
+    <!-- ===== التذييل ===== -->
+    <div class="footer-area">
+        <div style="font-size: 1.1rem; font-weight: 700;">© 2026 The Electronic Thunder. جميع الحقوق محفوظة.</div>
+        <div style="margin-top: 0.8rem; display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center;">
+            <span>📧 البريد: <a href="mailto:privacy@asargy.com">privacy@asargy.com</a></span>
+            <span>🌐 الموقع: asargy.com</span>
+            <span>🏢 الكيان: The Electronic Thunder</span>
+        </div>
+        <div style="margin-top: 1.4rem; background: #e5f2f4; padding: 0.7rem 1.4rem; border-radius: 60px;">
+            ✅ هذه السياسة متوافقة تماماً مع متطلبات Google Play، وتذكر صراحة اسم التطبيق واسم المطور (The Electronic Thunder) في مواضع متعددة.
+        </div>
+    </div>
+
+    <!-- ===== ختم نهائي ===== -->
+    <div style="margin-top: 1.5rem; display: flex; justify-content: center;">
+        <span style="background: #0f5f6b; color: white; padding: 0.4rem 2rem; border-radius: 60px; font-weight: 700; font-size: 1rem;">
+            ⚡ The Electronic Thunder – سياسة خصوصية الشيخ مقبل الوادعي ⚡
+        </span>
+    </div>
+
+</div> <!-- نهاية .privacy-card -->
+
+<!-- تعليق خفي للتأكيد -->
+<!-- سياسة خصوصية خالصة - بدون CDN أو مكتبات خارجية - أذونات حقيقية فقط -->
+</body>
+</html>
